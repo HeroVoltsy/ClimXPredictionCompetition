@@ -1,0 +1,21 @@
+{
+    "historical_start":"1850-01-01 12:00:00",
+    "historical_end":"2013-12-31 12:00:00",
+    "calendar":"noleap",
+    "observations":59860,
+    "years":164,
+    "latitude_cells":12,
+    "longitude_cells":18,
+    "variables":[
+        "tas",
+        "tasmax",
+        "tasmin",
+        "pr",
+        "huss",
+        "psl",
+        "sfcWind"
+    ],
+    "temperature_units":"degC",
+    "precipitation_units":"mm\/day",
+    "pressure_units":"hPa"
+}

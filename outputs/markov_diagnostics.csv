@@ -1,0 +1,15 @@
+representation,variable,conditional_mutual_information
+monthly_anomaly,tas,0.01086268016174462
+monthly_anomaly,tasmax,0.009107704795796935
+monthly_anomaly,tasmin,0.009709432211866613
+monthly_anomaly,pr,0.014805415843408718
+monthly_anomaly,huss,0.006304058617369827
+monthly_anomaly,psl,0.034488036345225584
+monthly_anomaly,sfcWind,0.07885842738272213
+linearly_detrended_anomaly,tas,0.01005317351273965
+linearly_detrended_anomaly,tasmax,0.008970089121905007
+linearly_detrended_anomaly,tasmin,0.010752677412086365
+linearly_detrended_anomaly,pr,0.015162486526591008
+linearly_detrended_anomaly,huss,0.007091701534425444
+linearly_detrended_anomaly,psl,0.034543097232431555
+linearly_detrended_anomaly,sfcWind,0.07794308442900456
